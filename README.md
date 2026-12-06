@@ -7,3 +7,5 @@
 - Install packages using `pip install pandas matplotlib seaborn`.
 - Make sure the dataset is located in the `data/` folder.
 - Run the analysis using `python3 capstone_mahi.py`.
+
+AI Disclosure: Used AI to troublehshoot coding errors that I made when making a chart. I pasted **my** code that had an error and asked what I did wrong and how to fix it. 
